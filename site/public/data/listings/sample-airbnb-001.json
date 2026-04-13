@@ -1,0 +1,161 @@
+{
+  "id": "sample-airbnb-001",
+  "source": "airbnb",
+  "url": "https://www.airbnb.com/rooms/example-54321",
+  "scrapedAt": "2026-04-12T10:30:00Z",
+  "address": {
+    "street": "312 Main St",
+    "city": "Laurel",
+    "state": "MD",
+    "zip": "20707"
+  },
+  "coordinates": { "lat": 39.0993, "lng": -76.8483 },
+  "price": { "amount": 89, "period": "night" },
+  "beds": 1,
+  "baths": 1,
+  "sqft": null,
+  "images": [],
+  "description": "Cozy private suite in Laurel, MD. Great for contractors and visitors to the Fort Meade area. Private entrance, free parking spot, fast WiFi. Small dogs welcome under 25 lbs. Walking distance to Laurel MARC station and downtown restaurants.",
+  "parking": {
+    "available": true,
+    "type": "surface",
+    "included": true,
+    "spaces": 1,
+    "cost": 0
+  },
+  "pets": {
+    "mentioned": true,
+    "allowed": true,
+    "restrictions": "Small dogs under 25 lbs only",
+    "deposit": 50,
+    "monthlyRent": 0
+  },
+  "propertyAmenities": ["wifi", "free-parking", "private-entrance", "kitchen", "ac"],
+  "lease": { "minMonths": null, "availableDate": null },
+  "costBreakdown": {
+    "rent": 2670,
+    "utilities": 0,
+    "parking": 0,
+    "petRent": 0,
+    "securityDeposit": 0,
+    "applicationFee": 0
+  },
+  "commute": {
+    "driving": {
+      "toWork": [
+        { "departAt": "07:00", "durationMin": 22, "distanceMi": 11.3, "route": "via MD-198 E to MD-295 N" },
+        { "departAt": "09:00", "durationMin": 35, "distanceMi": 11.3, "route": "via MD-198 E to MD-295 N" },
+        { "departAt": "12:00", "durationMin": 20, "distanceMi": 11.3, "route": "via MD-198 E" },
+        { "departAt": "17:00", "durationMin": 40, "distanceMi": 11.3, "route": "via MD-198 E to MD-295 N" }
+      ],
+      "fromWork": [
+        { "departAt": "07:00", "durationMin": 20, "distanceMi": 11.3, "route": "via MD-295 S to MD-198 W" },
+        { "departAt": "09:00", "durationMin": 28, "distanceMi": 11.3, "route": "via MD-295 S" },
+        { "departAt": "12:00", "durationMin": 18, "distanceMi": 11.3, "route": "via MD-198 W" },
+        { "departAt": "17:00", "durationMin": 42, "distanceMi": 11.3, "route": "via MD-295 S to MD-198 W" }
+      ]
+    },
+    "transit": {
+      "fortMeade": [
+        {
+          "departAt": "08:00",
+          "totalMin": 55,
+          "transfers": 1,
+          "walkMin": 20,
+          "steps": [
+            { "mode": "walk", "instruction": "Walk to Laurel MARC Station", "durationMin": 8, "distanceMi": 0.4 },
+            { "mode": "train", "instruction": "MARC Camden Line toward Baltimore", "durationMin": 12, "stops": 2 },
+            { "mode": "bus", "instruction": "Transfer to MTA 201 toward Fort Meade", "durationMin": 15, "stops": 5 },
+            { "mode": "walk", "instruction": "Walk to Reece Rd Gate", "durationMin": 12, "distanceMi": 0.6 }
+          ]
+        }
+      ],
+      "washingtonMallDC": [
+        {
+          "departAt": "08:00",
+          "totalMin": 50,
+          "transfers": 1,
+          "walkMin": 14,
+          "steps": [
+            { "mode": "walk", "instruction": "Walk to Laurel MARC Station", "durationMin": 8, "distanceMi": 0.4 },
+            { "mode": "train", "instruction": "MARC Camden Line toward Washington Union Station", "durationMin": 28, "stops": 4 },
+            { "mode": "walk", "instruction": "Walk from Union Station to National Mall", "durationMin": 14, "distanceMi": 0.7 }
+          ]
+        }
+      ],
+      "baltimoreMD": [
+        {
+          "departAt": "08:00",
+          "totalMin": 42,
+          "transfers": 0,
+          "walkMin": 16,
+          "steps": [
+            { "mode": "walk", "instruction": "Walk to Laurel MARC Station", "durationMin": 8, "distanceMi": 0.4 },
+            { "mode": "train", "instruction": "MARC Camden Line toward Baltimore Penn Station", "durationMin": 26, "stops": 4 },
+            { "mode": "walk", "instruction": "Walk to Inner Harbor", "durationMin": 8, "distanceMi": 0.4 }
+          ]
+        }
+      ]
+    }
+  },
+  "nearbyAmenities": {
+    "grocery": [
+      { "name": "Shoppers Food", "distanceMi": 0.6, "driveMin": 2, "rating": 3.5 },
+      { "name": "Giant Food", "distanceMi": 1.4, "driveMin": 5, "rating": 4.0 }
+    ],
+    "bars": [
+      { "name": "Sapphire Laurel", "distanceMi": 0.3, "driveMin": 1, "rating": 4.2 },
+      { "name": "Terrapin Adventures", "distanceMi": 1.8, "driveMin": 6, "rating": 4.5 }
+    ],
+    "museums": [
+      { "name": "Laurel Museum", "distanceMi": 0.5, "driveMin": 2, "rating": 4.0 }
+    ],
+    "parks": [
+      { "name": "Riverfront Park", "distanceMi": 0.4, "driveMin": 2, "rating": 4.3 }
+    ],
+    "gyms": [
+      { "name": "Retro Fitness", "distanceMi": 0.8, "driveMin": 3, "rating": 4.0 }
+    ]
+  },
+  "safety": {
+    "crimeGrade": "C+",
+    "crimeGradeSource": "CrimeGrade.org",
+    "areaVibesLivability": 58,
+    "recentCrimes": [
+      { "type": "theft", "date": "2026-04-01", "distance_mi": 0.3, "lat": 39.100, "lng": -76.849, "description": "Shoplifting" },
+      { "type": "assault", "date": "2026-03-20", "distance_mi": 0.5, "lat": 39.098, "lng": -76.850, "description": "Simple assault" },
+      { "type": "vehicleCrime", "date": "2026-03-10", "distance_mi": 0.7, "lat": 39.101, "lng": -76.845, "description": "Auto theft" }
+    ],
+    "crimeCounts90d": { "theft": 12, "burglary": 3, "assault": 4, "vehicleCrime": 8, "vandalism": 5 },
+    "crimeTrend": { "direction": "stable", "percentChange": 3 },
+    "sexOffendersWithin1mi": 3,
+    "overallRisk": "moderate"
+  },
+  "walkability": { "walkScore": 72, "transitScore": 55, "bikeScore": 60 },
+  "reviews": {
+    "overallRating": 4.7,
+    "totalReviews": 42,
+    "breakdown": { "cleanliness": 4.9, "accuracy": 4.6, "communication": 4.8, "location": 4.5, "value": 4.6 },
+    "recentExcerpts": [
+      { "author": "Sarah T.", "date": "2026-04-05", "rating": 5, "text": "Perfect for my TDY at Fort Meade. Clean, quiet, great WiFi." },
+      { "author": "Mike R.", "date": "2026-03-22", "rating": 5, "text": "Close to the MARC station, easy commute to DC. Would stay again." },
+      { "author": "Linda P.", "date": "2026-03-10", "rating": 4, "text": "Nice place but the neighborhood can feel a bit sketchy at night." }
+    ],
+    "sentiment": { "positive": 36, "neutral": 4, "negative": 2 },
+    "googleMapsRating": null,
+    "googleMapsReviewCount": 0
+  },
+  "hostTrust": {
+    "platform": "airbnb",
+    "hostName": "David M.",
+    "memberSince": "2022-03-15",
+    "isSuperhost": true,
+    "identityVerified": true,
+    "totalHostReviews": 186,
+    "responseRate": 99,
+    "responseTime": "within an hour",
+    "fraudFlags": [],
+    "trustLevel": "established"
+  },
+  "score": { "overall": 67.8, "commute": 62, "cost": 45, "amenities": 52, "safety": 58, "reviews": 88, "transit": 72 }
+}

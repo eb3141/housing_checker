@@ -1,0 +1,148 @@
+{
+  "id": "sample-zillow-001",
+  "source": "zillow",
+  "url": "https://www.zillow.com/example/12345",
+  "scrapedAt": "2026-04-12T10:00:00Z",
+  "address": {
+    "street": "1420 Odenton Rd",
+    "city": "Odenton",
+    "state": "MD",
+    "zip": "21113"
+  },
+  "coordinates": { "lat": 39.0840, "lng": -76.6960 },
+  "price": { "amount": 1850, "period": "month" },
+  "beds": 2,
+  "baths": 1,
+  "sqft": 950,
+  "images": [],
+  "description": "Charming 2-bedroom apartment in Odenton, minutes from Fort Meade. Features updated kitchen, in-unit washer/dryer, and private balcony. Community pool and fitness center included. Covered parking available. Cats allowed with deposit.",
+  "parking": {
+    "available": true,
+    "type": "garage",
+    "included": true,
+    "spaces": 1,
+    "cost": 0
+  },
+  "pets": {
+    "mentioned": true,
+    "allowed": true,
+    "restrictions": "Cats only, no dogs",
+    "deposit": 300,
+    "monthlyRent": 25
+  },
+  "propertyAmenities": ["dishwasher", "in-unit-laundry", "ac", "pool", "fitness-center", "balcony"],
+  "lease": { "minMonths": 12, "availableDate": "2026-06-01" },
+  "costBreakdown": {
+    "rent": 1850,
+    "utilities": 130,
+    "parking": 0,
+    "petRent": 25,
+    "securityDeposit": 1850,
+    "applicationFee": 50
+  },
+  "commute": {
+    "driving": {
+      "toWork": [
+        { "departAt": "07:00", "durationMin": 12, "distanceMi": 5.2, "route": "via MD-32 W" },
+        { "departAt": "09:00", "durationMin": 18, "distanceMi": 5.2, "route": "via MD-32 W" },
+        { "departAt": "12:00", "durationMin": 10, "distanceMi": 5.2, "route": "via MD-32 W" },
+        { "departAt": "17:00", "durationMin": 22, "distanceMi": 5.2, "route": "via MD-32 W" }
+      ],
+      "fromWork": [
+        { "departAt": "07:00", "durationMin": 11, "distanceMi": 5.2, "route": "via MD-32 E" },
+        { "departAt": "09:00", "durationMin": 15, "distanceMi": 5.2, "route": "via MD-32 E" },
+        { "departAt": "12:00", "durationMin": 10, "distanceMi": 5.2, "route": "via MD-32 E" },
+        { "departAt": "17:00", "durationMin": 20, "distanceMi": 5.2, "route": "via MD-32 E" }
+      ]
+    },
+    "transit": {
+      "fortMeade": [
+        {
+          "departAt": "08:00",
+          "totalMin": 35,
+          "transfers": 0,
+          "walkMin": 18,
+          "steps": [
+            { "mode": "walk", "instruction": "Walk to Odenton MARC Station", "durationMin": 10, "distanceMi": 0.5 },
+            { "mode": "bus", "instruction": "Take MTA LocalLink 201 toward Fort Meade", "durationMin": 12, "stops": 4 },
+            { "mode": "walk", "instruction": "Walk to Fort Meade Reece Rd Gate", "durationMin": 8, "distanceMi": 0.3 }
+          ]
+        }
+      ],
+      "washingtonMallDC": [
+        {
+          "departAt": "08:00",
+          "totalMin": 68,
+          "transfers": 1,
+          "walkMin": 15,
+          "steps": [
+            { "mode": "walk", "instruction": "Walk to Odenton MARC Station", "durationMin": 10, "distanceMi": 0.5 },
+            { "mode": "train", "instruction": "MARC Camden Line toward Washington Union Station", "durationMin": 42, "stops": 5 },
+            { "mode": "walk", "instruction": "Walk to National Mall", "durationMin": 16, "distanceMi": 0.8 }
+          ]
+        }
+      ],
+      "baltimoreMD": [
+        {
+          "departAt": "08:00",
+          "totalMin": 52,
+          "transfers": 1,
+          "walkMin": 14,
+          "steps": [
+            { "mode": "walk", "instruction": "Walk to Odenton MARC Station", "durationMin": 10, "distanceMi": 0.5 },
+            { "mode": "train", "instruction": "MARC Camden Line toward Baltimore Penn Station", "durationMin": 32, "stops": 3 },
+            { "mode": "walk", "instruction": "Walk to Inner Harbor", "durationMin": 10, "distanceMi": 0.5 }
+          ]
+        }
+      ]
+    }
+  },
+  "nearbyAmenities": {
+    "grocery": [
+      { "name": "Giant Food", "distanceMi": 1.1, "driveMin": 4, "rating": 4.0 },
+      { "name": "Safeway", "distanceMi": 2.3, "driveMin": 7, "rating": 3.8 },
+      { "name": "Lidl", "distanceMi": 3.1, "driveMin": 9, "rating": 4.3 }
+    ],
+    "bars": [
+      { "name": "Pub Dog Pizza & Drafthouse", "distanceMi": 2.5, "driveMin": 8, "rating": 4.4 }
+    ],
+    "museums": [
+      { "name": "National Cryptologic Museum", "distanceMi": 3.8, "driveMin": 10, "rating": 4.6 }
+    ],
+    "parks": [
+      { "name": "Odenton Regional Park", "distanceMi": 0.8, "driveMin": 3, "rating": 4.2 },
+      { "name": "Piney Orchard Nature Preserve", "distanceMi": 1.5, "driveMin": 5, "rating": 4.5 }
+    ],
+    "gyms": [
+      { "name": "Planet Fitness", "distanceMi": 1.8, "driveMin": 6, "rating": 4.1 }
+    ]
+  },
+  "safety": {
+    "crimeGrade": "B+",
+    "crimeGradeSource": "CrimeGrade.org",
+    "areaVibesLivability": 74,
+    "recentCrimes": [
+      { "type": "theft", "date": "2026-03-28", "distance_mi": 0.6, "lat": 39.085, "lng": -76.698, "description": "Larceny from vehicle" },
+      { "type": "vandalism", "date": "2026-03-15", "distance_mi": 0.8, "lat": 39.082, "lng": -76.692, "description": "Property damage" }
+    ],
+    "crimeCounts90d": { "theft": 5, "burglary": 1, "assault": 0, "vehicleCrime": 3, "vandalism": 2 },
+    "crimeTrend": { "direction": "down", "percentChange": -15 },
+    "sexOffendersWithin1mi": 1,
+    "overallRisk": "low"
+  },
+  "walkability": { "walkScore": 52, "transitScore": 38, "bikeScore": 45 },
+  "reviews": {
+    "overallRating": 4.2,
+    "totalReviews": 18,
+    "breakdown": null,
+    "recentExcerpts": [
+      { "author": "Maria K.", "date": "2026-02-14", "rating": 5, "text": "Great location close to Fort Meade. Management is responsive." },
+      { "author": "James L.", "date": "2026-01-20", "rating": 4, "text": "Nice apartment, parking is convenient. Wish there was a dog park nearby." }
+    ],
+    "sentiment": { "positive": 14, "neutral": 3, "negative": 1 },
+    "googleMapsRating": 4.0,
+    "googleMapsReviewCount": 22
+  },
+  "hostTrust": null,
+  "score": { "overall": 72.5, "commute": 88, "cost": 62, "amenities": 45, "safety": 78, "reviews": 75, "transit": 65 }
+}
